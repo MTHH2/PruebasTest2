@@ -60,3 +60,6 @@ def test_carrito_grande_tiene_el_total_esperado(carrito_vacio):
     assert carrito_vacio.unidades() == 10
     assert carrito_vacio.total() == 55000
 
+def test_carrito_con_descuento_pendiente(carrito_con_descuento_pendiente):
+    # Comprobar el total del carrito
+    assert carrito_con_descuento_pendiente.total() == 80000
