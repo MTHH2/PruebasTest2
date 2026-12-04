@@ -26,4 +26,4 @@ Sirven para clasificar las pruebas y poder ejecutar solamente un grupo determina
 
 ## Reflexión
 
-Pytest tiene diferentes opciones para organizar las pruebas y ejecutar solamente las que necesito. Aprendí a identificar pruebas omitidas, fallos esperados y pruebas marcadas como lentas.
+Pytest tiene diferentes opciones para organizar las pruebas y ejecutar solamente las que necesito. Identificar pruebas omitidas, fallos esperados y pruebas marcadas como lentas.
