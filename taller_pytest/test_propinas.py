@@ -1,3 +1,4 @@
+
 import pytest
 
 from propinas import calcular_propina
@@ -34,13 +35,18 @@ def test_cuenta_negativa_es_rechazada():  # Debe lanzar ValueError
         calcular_propina(-1, 10)
 
 
-def test_porcentaje_mayor_a_100_es_rechazado():  # Debe comprobar el mensaje del error
+def test_porcentaje_mayor_a_100_es_rechazado():  # Comprobar el mensaje del error
     with pytest.raises(ValueError, match="entre 0 y 100"):
         calcular_propina(50000, 150)
 
 
 def test_cuenta_cero_da_propina_cero():  # Comprobar una cuenta con valor cero
     assert calcular_propina(0, 15) == 0
+
+
+def test_mensaje_de_cuenta_negativa():  # Comprobar el mensaje de cuenta negativa
+    with pytest.raises(ValueError, match="negativa"):
+        calcular_propina(-500, 10)
 
 
 # APUNTES:
