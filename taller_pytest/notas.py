@@ -3,8 +3,8 @@ def clasificar_nota(nota):
     if not 0 <= nota <= 5:
         raise ValueError("La nota debe estar entre 0.0 y 5.0.")
 
-    # Revisar si la nota es mayor a 3
-    if nota > 3.0:
+    # Aprobar las notas desde 3.0
+    if nota >= 3.0:
         return "Aprobado"
 
     return "No aprobado"
