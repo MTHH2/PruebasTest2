@@ -51,3 +51,12 @@ def test_cantidad_invalida(carrito_vacio, cantidad):
     # Comprobar que no se acepten cantidades inválidas
     with pytest.raises(ValueError):
         carrito_vacio.agregar("Pelota", 15000, cantidad)
+def test_carrito_grande_tiene_el_total_esperado(carrito_vacio):
+    # Agregar diez productos con precios diferentes
+    for precio in range(1000, 10001, 1000):
+        carrito_vacio.agregar(f"Producto {precio}", precio)
+
+    # Comprobar las unidades y el total
+    assert carrito_vacio.unidades() == 10
+    assert carrito_vacio.total() == 55000
+
