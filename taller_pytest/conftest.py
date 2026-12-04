@@ -19,3 +19,12 @@ def carrito_con_dos_productos():
 
     # Retornar el carrito preparado
     return carrito
+
+@pytest.fixture
+def carrito_con_descuento_pendiente():
+    # Crear un carrito con un producto de 80000
+    carrito = Carrito()
+    carrito.agregar("Producto", 80000, 1)
+
+    # Retornar el carrito preparado
+    return carrito
