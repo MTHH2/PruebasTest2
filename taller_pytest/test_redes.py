@@ -21,14 +21,16 @@ def test_mascara_decimal(prefijo, esperada):
 
 # Probar cuántos equipos permite cada prefijo.
 @pytest.mark.parametrize(
-    "prefijo, esperados",
+    "prefijo, esperados",   
     [
         (24, 254),
         (26, 62),
         (27, 30),
+        (29, 6),
         (30, 2),
+        
     ],
-    ids=["red /24", "red /26", "red /27", "enlace /30"],
+    ids=["red /24", "red /26", "red /27", "red /29", "enlace /30"],
 )
 def test_hosts_utiles(prefijo, esperados):
     # Comprobar la cantidad de equipos.
