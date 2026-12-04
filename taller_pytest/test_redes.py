@@ -41,3 +41,17 @@ def test_hosts_utiles_fuera_de_rango(prefijo):
     # Comprobar que se genere un error.
     with pytest.raises(ValueError):
         hosts_utiles(prefijo)
+
+
+# Probar los valores extremos de las máscaras.
+@pytest.mark.parametrize(
+    "prefijo, esperada",
+    [
+        (0, "0.0.0.0"),
+        (32, "255.255.255.255"),
+    ],
+    ids=["prefijo cero", "prefijo treinta y dos"],
+)
+def test_mascara_decimal_extremos(prefijo, esperada):
+    # Comprobar el resultado de cada extremo.
+    assert mascara_decimal(prefijo) == esperada
