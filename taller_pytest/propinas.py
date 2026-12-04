@@ -5,3 +5,5 @@ def calcular_propina(cuenta, porcentaje):
     if not 0 <= porcentaje <= 100:
         raise ValueError("El porcentaje debe estar entre 0 y 100.")
     return round(cuenta * porcentaje / 100, 2)
+
+
